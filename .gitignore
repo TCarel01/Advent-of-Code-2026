@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+*/Inputs/*
+.idea/*
+Advent of Code 2026.sln.DotSettings.user
